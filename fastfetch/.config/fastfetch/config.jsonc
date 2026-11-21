@@ -1,0 +1,24 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+	"separator", 
+    "os",
+    "packages",
+    "shell",
+    "brightness",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+    "battery",
+    "localip",
+    "uptime",
+    "break",
+  ],
+  "display": {
+  "color": {
+  	"keys": "white"
+  },
+  }
+}
