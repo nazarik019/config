@@ -113,7 +113,7 @@ tooltip label {
 
 #custom-poweroff,
 #custom-suspend {
-    padding: 0px 0.5em;
+    padding: 0px 0.4em;
     background-color:transparent;
     border-radius: 12px;
     transition: all 150ms ease-in-out;
@@ -205,15 +205,10 @@ window.bottom#waybar {
     color:white
 }
 
-#hardware {
-    margin: 0px 3px 0px 3px;
-    padding: 0px 4px;
-}
-
 #cpu,
 #memory,
 #temperature {
-    padding: 0px 3px;
+    padding: 0px 4px;
 }
 
 /* #memory {

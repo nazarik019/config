@@ -163,8 +163,8 @@
   },
   "disk": {
     "interval": 30,
-    "path": "/home",
-    "format": "DISK: {specific_used:1.0f}G/{specific_total:1.0f}G used (/home) |",
+    "paths": ["/home"],
+    "format": "DISK: {specific_used:1.0f}G used (/home) |",
     "unit": "GB",
     "tooltip": false
   },
