@@ -67,7 +67,9 @@ tooltip label {
 }
 
 #battery,
-#pulseaudio {
+#pulseaudio,
+#network,
+#language {
     box-shadow: none;
     font-weight: 600;
     text-shadow: none;
@@ -77,14 +79,8 @@ tooltip label {
     transition: all 150ms ease-in-out;
 }
 
-#network {
-    box-shadow: none;
-    font-weight: 600;
-    text-shadow: none;
-    margin: 3px 3px 4px 3px;
-    padding: 0px 6px;
-    background:rgba(0, 0, 0, 0.67);
-    transition: all 150ms ease-in-out;
+#language {
+    min-width: 1.5em;
 }
 
 #clock {
@@ -100,12 +96,6 @@ tooltip label {
 
 
 #custom-notifications,
-#language {
-    background-color: transparent;
-    /*margin: 2px 3px 4px 3px;*/
-    padding: 0px 0.5em;
-}
-
 #power-profiles-daemon {
     background-color: transparent;
     padding: 0px 0.5em;
@@ -121,7 +111,8 @@ tooltip label {
 
 #battery:hover,
 #pulseaudio:hover,
-#network:hover {
+#network:hover,
+#language:hover {
     box-shadow: none;
     background-color: rgba(255,255,255,0.67);
     color: black;

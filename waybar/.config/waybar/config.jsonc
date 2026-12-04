@@ -13,7 +13,7 @@
     },
     "group/right": {
       "orientation": "inherit",
-      "modules": ["hyprland/language", "group/subright", "network", "pulseaudio", "battery"]
+      "modules": ["group/subright", "hyprland/language", "network", "pulseaudio", "battery"]
     },
     "group/left": {
       "orientation": "inherit",
@@ -100,9 +100,12 @@
   "tooltip": false
 }, // can also implement {ipaddr} (larp)
 "hyprland/language": {
-	"format-en": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-	"format-uk": "🇺🇦",
-	"format-fr": "🇨🇵",
+	// "format-en": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+	// "format-uk": "🇺🇦",
+	// "format-fr": "🇨🇵",
+	"format-en": "EN",
+	"format-uk": "UA",
+	"format-fr": "fr",
 	"on-click": "hyprctl switchxkblayout current next",
 },
 "custom/poweroff": {
@@ -115,17 +118,6 @@
   "tooltip": false,
   "on-click": "systemctl suspend"
 },// systemctl suspend shortcut
-"tray": {
-	"icon-size": 13,
-	"spacing": 10,
-	"icons": {
-	    "nm-applet": "nm",
-			"TelegramDesktop": false,
-			"Discord": false,
-			"Steam": false,
-	},
-	"tooltip": false
-}
 },
 
 // BOTTOM BAR

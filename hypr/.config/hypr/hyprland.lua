@@ -237,6 +237,12 @@ hl.gesture({
 
 -- My devices 
 hl.device({
+    name = "razer-razer-deathadder-essential-1",
+    sensitivity = -0.44,
+    accel_profile = "flat"
+})
+
+hl.device({
     name = "razer-razer-deathadder-essential",
     sensitivity = -0.44,
     accel_profile = "flat"
@@ -276,7 +282,7 @@ hl.bind(mainMod .. " + G", hl.dsp.exec_cmd(browser)) -- web browser hotkey
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind("SUPER + A", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy')) -- capture a part of the screen and copy to clipboard
 hl.bind("SUPER + X", hl.dsp.exec_cmd('grim - | wl-copy')) -- capture & copy entire screen
--- hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("~/.config/waybar/launch.sh")) -- restart waybar script
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("~/.config/waybar/launch.sh")) -- restart waybar script
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
