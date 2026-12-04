@@ -83,6 +83,10 @@ tooltip label {
     min-width: 1.5em;
 }
 
+#network {
+	padding: 0px 6px;
+}
+
 #clock {
     box-shadow: none;
     font-weight: 700;
