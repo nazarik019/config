@@ -27,7 +27,7 @@ local browser = "librewolf"
 ---- AUTOSTART ----
 -------------------
 
--- See https://wiki.hypr.land/Configuring/Basics/Autostart/
+-- See https://wiki.hyprland/Configuring/Basics/Autostart/
 
 -- Autostart processes
  hl.on("hyprland.start", function () 
@@ -35,7 +35,6 @@ local browser = "librewolf"
    hl.exec_cmd("waybar & hyprpaper")
    --hl.exec_cmd("systemctl --user start hyprpolkitagent") 
 end)
-
 
 
 -------------------------------
@@ -379,7 +378,7 @@ hl.window_rule({
 
 hl.window_rule({
 	match = {
-		class = "^(dev\\.zed\\.Zed|Spotify|discord)$",	
+		class = "^(dev\\.zed\\.Zed|Spotify|discord|org.kde.dolphin)$",	
 	},
 	opacity = "0.85",
 })
