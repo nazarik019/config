@@ -140,15 +140,18 @@
     enable_pcre_regex = false
 
 [urgency_low]
+    background = "#111111"
     timeout = 10
     default_icon = dialog-information
 
 [urgency_normal]
+    background = "#111111"
     timeout = 10
     override_pause_level = 30
     default_icon = dialog-information
 
 [urgency_critical]
+    background = "#111111"
     timeout = 0
     override_pause_level = 60
     default_icon = dialog-warning
